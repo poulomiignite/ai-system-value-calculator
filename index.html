@@ -318,7 +318,7 @@
 
     <!-- ============ TAB 3: EXTRA REVENUE ============ -->
     <div class="panel" id="panel-growth">
-      <p class="panel-intro">How much more revenue could you make if you weren't spending hours on repetitive work? Move the sliders to find out.</p>
+      <p class="panel-intro">How much more revenue could you make if the hours you spend on repetitive work were actually spent on serving clients? Move the sliders to find out.</p>
       <p class="sub-note" style="margin:-14px 0 24px;">Note: This is the best case. It assumes you put every freed hour back into revenue-earning work.</p>
 
       <div class="slider-block">
@@ -341,7 +341,7 @@
 
       <div class="slider-block">
         <div class="slider-head">
-          <span class="label">Your hourly rate</span>
+          <span class="label">Avg hourly rate per person</span>
           <span class="value" id="gRevVal">&euro;150/hr</span>
         </div>
         <input type="range" id="gRev" min="50" max="500" value="150" step="10" />
@@ -371,7 +371,7 @@
 
       <div class="banner">
         <div class="banner-top">
-          <span class="inv">ONE-TIME BUILD: &euro;5,397</span>
+          <span class="inv">ONE-TIME BUILD: &euro;5,997</span>
           <span class="pay" id="gNet">&euro;43,503 net in year one</span>
         </div>
         <div class="bar"><div class="bar-fill" id="gBar" style="width:85%"></div></div>
@@ -391,7 +391,7 @@
 
 <script>
   // ---- config ----
-  var BUILD        = 5397;            // AIOS Architecture (EUR), one-time
+  var BUILD        = 5997;            // AIOS Architecture (EUR), one-time (1,999 x 3)
   var REDUCTION    = 0.70;            // 70% of repetitive hours removed
   var WEEKS_YEAR   = 11 * (52 / 12);  // 11 working months for the ROI tab
   var HIRE_WEEKS   = 52;             // a hire is paid across the full year
@@ -482,7 +482,7 @@
     if (netY1 >= 0){
       el('gNet').textContent = fmtFull(netY1) + ' net in year one';
       el('gBar').style.width = Math.max(6, Math.min(100, (netY1 / gains) * 100)) + '%';
-      var msg = 'That is ' + fmtFull(gains) + ' of new revenue potential against a one-time €5,397 build. ';
+      var msg = 'That is ' + fmtFull(gains) + ' of new revenue potential against a one-time €5,997 build. ';
       if (gains / 2 >= BUILD){
         msg += 'Even if you only capture half of it, you are still ' + fmtFull(gains / 2 - BUILD) + ' ahead. ';
       }
