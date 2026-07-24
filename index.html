@@ -70,12 +70,14 @@
     border-radius:14px;padding:5px;margin-bottom:28px;
   }
   .tab{
-    flex:1;appearance:none;border:none;cursor:pointer;background:transparent;
-    color:var(--slate);font-family:var(--font-head);font-weight:600;font-size:15px;
+    flex:1;appearance:none;cursor:pointer;
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.14);
+    color:#E6E6EA;font-family:var(--font-head);font-weight:600;font-size:15px;
     padding:12px 10px;border-radius:10px;transition:all .15s ease;
   }
-  .tab:hover{color:var(--white);}
-  .tab.active{background:var(--fuchsia);color:#fff;box-shadow:0 0 20px var(--fuchsia-glow);}
+  .tab:hover{background:rgba(255,255,255,0.16);color:#fff;}
+  .tab.active{background:var(--fuchsia);border-color:var(--fuchsia);color:#fff;box-shadow:0 0 20px var(--fuchsia-glow);}
 
   .panel.hidden{display:none;}
   .panel-intro{color:var(--slate);font-size:14.5px;margin:0 0 24px;line-height:1.5;}
