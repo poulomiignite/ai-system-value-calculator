@@ -17,7 +17,7 @@ Also worth noting: talk ratio on the Lavinia call was ~1,140 lines to 456 — ab
 
 Goals: one decision at a time, get paid for scoping, and never quote a fixed price on work that hasn't been sized.
 
-**Strategy decision only — no repo changes.**
+**Strategy decision only — no changes to the calculator app in this repo.**
 
 ---
 
@@ -27,8 +27,8 @@ Goals: one decision at a time, get paid for scoping, and never quote a fixed pri
 |---|---|---|
 | Free sheet | — | "List what eats your time, and what you'd want AI to do." Plus: which tools do you use. |
 | Audit | **€399** | 45-min call + **written roadmap** of what's possible, ranked. Credited against the build. |
-| Build month | **€2,899**, less €399 credit = **€2,500** | Kickoff + 3 build sessions. Setup and connections in week 1, first system live within 2 weeks. |
-| Monthly | **€1,599/mo**, or **€4,499** for three | 3 more automations, 3 sessions, renewable |
+| Build month | **€2,899**, less €399 credit = **€2,500** | Kickoff + 3 build sessions. Core system installed and tools connected in week 1, first problem solved within 2 weeks. |
+| Monthly | **€1,599/mo**, or **€4,499** for three | 3 more problems solved, 3 sessions, renewable |
 | Custom | **from €800/system** | Quoted separately — see guardrails |
 | Care | **€297/mo** | Maintenance, async, monthly check-in, after building stops |
 
@@ -40,7 +40,7 @@ Net: €2,500 if they continue, €399 if they don't (vs €0 today). Better eit
 
 ### The audit unlocks the pre-build
 
-The blocker was *"I can't pre-build if I don't know what it is."* After the audit you do know. Build the document-shaped one between the audit and the kickoff, and open session 1 with something already working.
+The blocker was *"I can't pre-build if I don't know what it is."* After the audit you do know. The core system is assembled from their intake form and installed at kickoff; build the document-shaped one between the audit and the kickoff too, so session 1 opens with something already working rather than an empty folder.
 
 ### Sell the €399 with the downside stated
 
@@ -52,7 +52,7 @@ The blocker was *"I can't pre-build if I don't know what it is."* After the audi
 
 ### Framing the complexity cap
 
-"3–4 steps max" reads as a limit. Say instead: *"we start with quick wins; anything bigger gets scoped properly so it gets the time it needs."* Same rule, reads as judgment rather than a cap.
+"3–4 steps max" reads as a limit, and it only measures one kind of build anyway. Say instead: *"we start with quick wins; anything bigger gets scoped properly so it gets the time it needs."* Reads as judgment rather than a cap, and it's the week test underneath.
 
 ### The audit is the default first sale
 
@@ -64,26 +64,30 @@ It's what they're already asking for, and it's the smallest possible yes. It als
 
 **Exception:** if someone is ready to buy the build on the first call, sell them the build. The audit is the default path, not a mandatory toll — never downgrade a ready buyer.
 
-Deliverable: a written list of what can be automated, ranked by value, each marked simple / complex / not worth it. That document is also the build brief and the renewal pitch.
+Deliverable: a written list of the problems worth solving, ranked by value, each marked simple / complex / not worth it. That document is also the build brief and the renewal pitch.
 
 ---
 
 ## Guardrails — what counts as a build
 
-The single most important operational rule. From the Lavinia call: *"as long as it's more than three steps, it's more complex."*
+**A build is a problem from the audit, solved.** Not a workflow count. The fix takes whichever form the problem needs:
 
-**Inside the price (entry three, and the €1,599 three):**
-- up to ~3–4 steps
-- tools with existing connectors
-- one trigger, no branching logic
+- **a skill** in their system — invoked when they need it, no trigger
+- **an automation** in their Zapier/Make — where something has to fire on its own
+- **a prompt or tracker** they run manually — for the ad hoc work that varies every time
+
+All three count the same against the three. Which form it takes is a build decision, not a pricing one — never let a client feel short-changed because their fix was a prompt rather than a pipeline.
+
+**Sizing: the week test, and only the week test.** Can I build this in a week? If not, split it or quote it. Step counts only measure automations, so they can't size two of the three forms above. One rule covers all of them.
 
 **Quoted separately, from €800:**
-- more than 4 steps, or branching/conditional logic
+- anything custom — API work against tools with no connector, bespoke integrations
 - chains across three or more systems
-- tools with no connector — API work
-- anything needing a database, repo, dashboard or deployment
+- anything needing hosted infrastructure the client has to run: a database, a dashboard, a deployed service
 
-**Setup is not a build.** Uploading contacts into Pipedrive, connecting accounts, tidying the CRM — that's session-1 groundwork. Never let a client spend one of their three slots on data entry.
+Note this is about **their** operations, not about how you deliver. Your own system repo is delivery plumbing (see below) and never makes a build "custom."
+
+**Setup is not a build.** Installing the core system, connecting accounts, uploading contacts into Pipedrive, tidying the CRM — that's session-1 groundwork. Never let a client spend one of their three slots on data entry.
 
 ### Pick easiest wins first, not highest value
 
@@ -105,12 +109,14 @@ Confirmed pattern: **clarify steps in one session → next session shows it work
 
 | Session | Content |
 |---|---|
-| 1 — kickoff | Setup and tool connections. Reveal the pre-build. Confirm the three from the roadmap. Walk through #1. |
+| 1 — kickoff | Install the core system. Connect their tools live — they enter their own API keys / authorize OAuth. Reveal the pre-build. Confirm the three from the roadmap. Walk through #1. |
 | 2 | Show #1 working, connect, teach. Walk through #2. |
 | 3 | Show #2 working, connect, teach. Walk through #3. |
 | 4 | Show #3, handover, scope next month. |
 
-First system live within two weeks of kickoff.
+First problem solved within two weeks of kickoff.
+
+**Kickoff is an install, not a build-out.** The core system is assembled from their intake form before the call and shipped as a single installer — they double-click, it lands as a folder, tools get called in. What the session is actually for is the part that can't be pre-built: their credentials. Budget the time for connecting accounts, not for setting up the system.
 
 **Session 4 is overloaded** — build #3, handover *and* next-month scoping in 90 minutes. Either run it at 2 hours or send the handover doc async and keep the session for the build and the scoping.
 
@@ -127,10 +133,17 @@ Deliberately unresolved. Working heuristic until it settles:
 
 That keeps the empowerment promise honest without making everything a slow co-build.
 
-### Delivery mode by client, not by habit
+### Delivery mode — one pipe, invisible to them
 
-- **Non-technical (most of them, incl. Lavinia):** skill uploaded to their Claude account; automations built in *their* Zapier/Make account via screen-share. **No GitHub.** Lavinia logs deals in a spreadsheet and pays £20/mo for Pipedrive — a repo makes handover fail and kills the empowerment promise.
-- **Technical:** repo, MCP, the works.
+Every client gets the same thing, technical or not: **a folder on their machine.** They open it, work in it, save things in it. That's the whole mental model they need.
+
+Behind it, the system ships from a repo you own and maintain. It reaches them as an installer built from their intake form; updates you push arrive on their machine on their next session with nothing for them to do. **They never see git, never clone anything, never resolve a merge.** The repo is your delivery and update mechanism — it is not something they operate, and it is not part of what they're buying.
+
+That's what makes this work for Lavinia, who logs deals in a spreadsheet and pays £20/mo for Pipedrive. The old worry — *"a repo makes handover fail and kills the empowerment promise"* — only applies if the client has to touch it. They don't.
+
+What still varies by client is **what goes in the folder**, not how it ships: skills and prompts for everyone, MCP connections and deeper tooling where they'll actually use it.
+
+Automations that need a trigger still live in *their* Zapier/Make account, built via screen-share, for the same reason as before — the trigger has to fire without anyone opening a folder.
 
 ### Ad hoc workflows
 
@@ -139,20 +152,20 @@ Things with no clean trigger that vary each time (Lavinia's phone dispatch acros
 - **A skill invoked manually** — no trigger, she runs it when needed.
 - **A tracker that reminds.** She asked outright: *"I'll just need maybe a system that can just remind me."*
 
-Real deliverables, cheaper to build. Saying "this one shouldn't be automated" on a call builds credibility.
+Real deliverables, cheaper to build, and they count as one of the three like anything else. Saying "this one shouldn't be automated" on a call builds credibility.
 
 ---
 
 ## Access
 
-You will not have their OAuth, API keys or logins. So:
+You do not hold their OAuth, API keys or logins. So:
 
-- **Between sessions:** build the *logic* — skill files, blueprints, prompts.
-- **In the session:** they import and connect, logged into their own accounts, screen-share. Fifteen minutes. It's also the teaching moment — they authorize it, so they know where it lives.
+- **Between sessions:** build the *logic* — skill files, blueprints, prompts. All of it credential-free.
+- **In the session:** they connect, logged into their own accounts, screen-share. Keys and tokens go into their own machine, never into anything you keep or push. Fifteen minutes. It's also the teaching moment — they authorize it, so they know where it lives.
 - Never take passwords. Guest/collaborator seats where supported (Make, Zapier, Notion, Slack).
-- Session 1 hands them a written list of what access each build needs.
+- Session 1 hands them a written list of what access each build needs — send it **before** the call so they can find the logins in advance, or kickoff stalls hunting for a password.
 
-**Pre-build = the document-shaped one.** Can't pre-build an integration without credentials, but anything touching files and rules works. Intake at purchase is narrow: *what's the one repetitive thing you do with documents — send three examples.* If a client has nothing document-shaped, skip the pre-build for them.
+**The credential line is what's pre-buildable.** Everything that doesn't need a login gets built before kickoff: the core system itself, assembled from the intake form, plus the first document-shaped build. Anything touching files and rules works. Intake at purchase is narrow: *what's the one repetitive thing you do with documents — send three examples.* If a client has nothing document-shaped, they still get the installed system on day one; just skip the extra pre-build for them.
 
 ---
 
@@ -160,9 +173,9 @@ You will not have their OAuth, API keys or logins. So:
 
 **1. The list, written in session 1.** The three builds go in a shared doc. Everything thought of afterwards goes on a second list headed *next month*. The point isn't refusal — when they ask for a fourth thing, it's *"yes, that's next month's list."*
 
-**2. One system per session, finished that week.** Never a bit of each; that ends the month with four half-built things needing "one more tweak," which is unpaid month two.
+**2. One problem per session, finished that week.** Never a bit of each; that ends the month with four half-built things needing "one more tweak," which is unpaid month two.
 
-**3. The week test.** Size each build privately: buildable in a week? If not — split it, or quote it.
+**3. The week test.** Size each build privately: buildable in a week? If not — split it, or quote it. This is the only sizing rule, and it applies whatever form the fix takes.
 
 The next-month list is the renewal pitch, and the client wrote it.
 
@@ -172,7 +185,7 @@ The next-month list is the renewal pitch, and the client wrote it.
 
 Completion, not results:
 
-> *"The three systems we agree in session one will be live and working, as long as you can give access to the tools they run on. If a tool turns out not to allow it, we swap that build for something else on your list — no extra cost."*
+> *"The three things we agree in session one will be solved and working, as long as you can give access to the tools they run on. If a tool turns out not to allow it, we swap that one for something else on your list — no extra cost."*
 
 Safe because of the scope discipline: nothing goes on the list that hasn't been sized. Exposure is limited to own estimation error.
 
@@ -196,11 +209,14 @@ One offer, two terms — never two offers.
 
 ## Language
 
-No jargon on sales calls — no orchestration, agentic, agents, systems architecture. "Automate three things," never "three workflows."
+No jargon on sales calls — no orchestration, agentic, agents, systems architecture, repos. "Fix the three things eating your week," never "three workflows."
 
-- **Audit:** *"Let's find out what in your business can actually be automated, and what it's worth."*
-- **Build:** *"The three things eating most of your week, automated in a month — and you'll know how to run them."*
-- **Monthly:** *"Every month we find what's costing you the most time and get AI doing it."*
+Say **solved**, not **automated**. Some fixes are automations, some are a skill or a prompt they run themselves, and promising "automated" makes the manual ones feel like a downgrade when they land.
+
+- **Audit:** *"Let's find out what in your business is worth handing to AI, and what it's worth to you."*
+- **Build:** *"The three things eating most of your week, sorted in a month — and you'll know how to run them."*
+- **Monthly:** *"Every month we find what's costing you the most time and take it off your plate."*
+- **The system:** *"You'll get a folder on your computer. You open it, and everything we've built is in there."* Nothing about repos, installs or updates — updates just happen.
 
 Numbering is safe when the items are *theirs* and defined ("your three biggest time-drains, picked in session one"). It was unsafe as an abstract quota ("12 workflows").
 
@@ -269,5 +285,6 @@ No code to test. The next few calls are the test:
 
 1. Does the €399 audit close on the first call without deliberation?
 2. Does the roadmap convert to the build?
-3. Does session 1 sizing hold — no build overruns?
-4. Does session 4 convert to a monthly?
+3. Does kickoff hold — installer runs clean, connections finished inside the session, no second setup call?
+4. Does session 1 sizing hold — no build overruns?
+5. Does session 4 convert to a monthly?
