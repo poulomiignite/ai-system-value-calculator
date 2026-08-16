@@ -28,15 +28,29 @@ Goals: one decision at a time, get paid for scoping, and never quote a fixed pri
 | Free sheet | — | "List what eats your time, and what you'd want AI to do." Plus: which tools do you use. |
 | Audit | **€399** | 45-min call + **written roadmap** of what's possible, ranked. Credited against the build. |
 | Build month | **€2,899**, less €399 credit = **€2,500** | Kickoff + 3 build sessions. Core system installed and tools connected in week 1, first problem solved within 2 weeks. |
-| Monthly | **€1,599/mo**, or **€4,499** for three | 3 more problems solved, 3 sessions, renewable |
+| Monthly | **€1,699/mo**, or **€4,799** for three | 3 more problems solved, 3 sessions, maintenance included, renewable |
 | Custom | **from €800/system** | Quoted separately — see guardrails |
-| Care | **€297/mo** | Maintenance, async, monthly check-in, after building stops |
+| Care | **€197/mo** | System stays current, async support, monthly check-in. No new builds. |
 
 Net: €2,500 if they continue, €399 if they don't (vs €0 today). Better either way, since not everyone continues.
 
 **Arithmetic matters here** — €2,799 − €399 = €2,400, not €2,499. €2,899/€2,500 keeps round numbers at both ends with the credit at full value.
 
-**Three months at €4,499** against €1,599 × 3 = €4,797. €3,999 would be a 17% discount — too steep for the cash-flow benefit it buys.
+**Three months at €4,799** against €1,699 × 3 = €5,097 — a ~6% discount, enough to reward the commitment without giving away a month. Anything near €4,299 is a 16% discount, too steep for the cash-flow benefit it buys.
+
+### After the build month — three paths, and one of them is leaving
+
+Say all three on the call. The exit being real is what makes the other two feel like a choice rather than a trap.
+
+| | Price | What they get |
+|---|---|---|
+| **Monthly** | €1,699/mo | 3 more problems solved, 3 sessions, and the system stays current |
+| **Care** | €197/mo | No new builds. System stays current, async support, monthly check-in. |
+| **Leave** | — | Run the handover skill. They download the system to their own drive and keep using it — no updates, no support, nothing owed. |
+
+Maintenance is bundled into the monthly rather than sold alongside it — an active client should never get an invoice for keeping working what they already paid for. Care exists for the gap after building stops, and it's priced to be an easy yes rather than a second decision.
+
+**The handover exit is a sales asset, not a loss.** *"If you ever want to stop, you keep everything — I'll hand it over and it's yours."* It removes the lock-in objection, and it's honest: the system runs without you, it just stops improving.
 
 ### The audit unlocks the pre-build
 
@@ -201,7 +215,8 @@ One offer, two terms — never two offers.
 
 - Audit €399, paid upfront
 - Build €2,899, less €399 credit = €2,500 — in full, or 3 × €917
-- Monthly €1,599, or €4,499 for three upfront
+- Monthly €1,699, or €4,799 for three upfront
+- Care €197/mo, rolling, cancel any time — and cancelling means handover, not lockout
 
 52% of clients are likelier to enrol with flexible payment; high-ticket above $2,500 almost always involves installments. Expect failed payments — use a processor that auto-retries; sessions pause on failure.
 
@@ -216,6 +231,7 @@ Say **solved**, not **automated**. Some fixes are automations, some are a skill 
 - **Audit:** *"Let's find out what in your business is worth handing to AI, and what it's worth to you."*
 - **Build:** *"The three things eating most of your week, sorted in a month — and you'll know how to run them."*
 - **Monthly:** *"Every month we find what's costing you the most time and take it off your plate."*
+- **Leaving:** *"If you ever want to stop, you keep everything — I hand it over and it's yours to run."*
 - **The system:** *"You'll get a folder on your computer. You open it, and everything we've built is in there."* Nothing about repos, installs or updates — updates just happen.
 
 Numbering is safe when the items are *theirs* and defined ("your three biggest time-drains, picked in session one"). It was unsafe as an abstract quota ("12 workflows").
@@ -229,6 +245,8 @@ Teaching is the delivery method, not a separate product. Done-with-you means the
 **Don't build a curriculum.** The moment it's a syllabus it competes with a €200 course. It's worth more because it's taught live on their business.
 
 The DIY fear is misplaced: anyone who'd genuinely self-serve was never buying at €5,397. Retention runs on no time, new bottlenecks, and no judgment about what to attack next — not ignorance.
+
+That's also why the handover exit is safe to offer. Giving them a system they can keep and run without you doesn't cost you the client, because none of the reasons they stay were about being unable to leave.
 
 ---
 
@@ -258,7 +276,7 @@ Rolling months aren't guaranteed, but neither are packages — a 3-month contain
 1. Audit → build conversion
 2. Build → monthly attach rate
 3. Average months per client
-4. % landing on care
+4. % landing on care vs % taking handover — the split after building stops is the number that tells you whether Care is priced right
 
 ~10 clients gives a real model.
 
